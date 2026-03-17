@@ -1,0 +1,75 @@
+// Archivo: styles.scss
+@use '@angular/material' as mat;
+
+// 1. Incluir el núcleo de estilos
+@include mat.core();
+
+// 2. Tema moderno Angular Material v3
+$task-manager-theme: mat.define-theme((
+  color: (
+    theme-type: light,
+    primary: mat.$violet-palette,
+    tertiary: mat.$cyan-palette,
+  ),
+  typography: (
+    brand-family: 'Roboto',
+    plain-family: 'Roboto',
+  ),
+  density: (
+    scale: 0,
+  ),
+));
+
+// 3. Aplicar tema
+:root {
+  @include mat.all-component-themes($task-manager-theme);
+}
+
+// --- Variables globales ---
+:root {
+  --tm-bg: #f0f2f5;
+  --tm-surface: #ffffff;
+  --tm-primary: #3949ab;
+  --tm-accent: #00acc1;
+  --tm-text: #1a1a2e;
+  --tm-text-muted: #6b6b7b;
+  --tm-border: #e0e0e0;
+  --tm-radius: 12px;
+  --tm-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  --tm-shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.12);
+
+  --chip-pendiente: #fff8e1;
+  --chip-progreso: #e3f2fd;
+  --chip-completada: #e8f5e9;
+  --chip-pendiente-t: #f57f17;
+  --chip-progreso-t: #1565c0;
+  --chip-completada-t: #2e7d32;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background: var(--tm-bg);
+  color: var(--tm-text);
+  min-height: 100vh;
+}
+
+// --- Mejoras a componentes ---
+.mat-mdc-card {
+  border-radius: var(--tm-radius) !important;
+  box-shadow: var(--tm-shadow) !important;
+}
+
+.mat-mdc-dialog-container {
+  border-radius: var(--tm-radius) !important;
+}
+
+.snack-success .mdc-snackbar__surface {
+  background: #2e7d32 !important;
+  color: white !important;
+}
+.snack-error .mdc-snackbar__surface {
+  background: #c62828 !important;
+  color: white !important;
+}
