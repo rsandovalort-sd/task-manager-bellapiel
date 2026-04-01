@@ -1,4 +1,4 @@
-# Task Manager - Prueba Tecnica Full Stack Application - BellaPiel 
+# Task Manager
 
 Aplicación web de gestión de tareas desarrollada como prueba técnica para un rol de **Desarrollador Full Stack Junior**.
 El proyecto demuestra habilidades en desarrollo frontend y backend, consumo de APIs, manejo de base de datos y buenas prácticas de arquitectura.
